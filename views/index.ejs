@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini Guest Book</title>
+</head>
+<body>
+    <h1>Guest Book</h1>
+
+    <form action="/add" method="POST">
+        <input type="text" name="message" placeholder="Enter message" required />
+        <button type="submit">Add</button>
+    </form>
+
+    <h2>Messages:</h2>
+    <ul>
+        <% messages.forEach(function(msg) { %>
+            <li><%= msg %></li>
+        <% }) %>
+    </ul>
+</body>
+</html>
